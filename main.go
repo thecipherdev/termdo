@@ -6,5 +6,5 @@ import (
 )
 
 func main() {
-	fmt.Println("Welcome to termgo")
+	fmt.Println("Welcome to yet again another abandoned idea")
 }
